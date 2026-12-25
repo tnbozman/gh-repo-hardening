@@ -1,0 +1,63 @@
+{
+  "owner": "tnbozman",
+  "defaults": {
+    "required_approvals": 0,
+    "required_checks": [],
+    "floating_tags": [],
+    "allowed_action_patterns": [],
+    "sha_pinning": true,
+    "allowed_events": [
+      "push",
+      "pull_request",
+      "merge_group",
+      "release",
+      "schedule",
+      "workflow_call",
+      "workflow_dispatch"
+    ],
+    "require_lockfile": false,
+    "codeql_default_setup": true,
+    "release_environment": null,
+    "approved": {
+      "collaborators": [],
+      "deploy_keys": [],
+      "webhooks": [],
+      "runners": [],
+      "autorun_files": {}
+    }
+  },
+  "repos": {
+    "gh-repo-hardening": {
+      "enabled": true,
+      "required_checks": [
+        "test"
+      ],
+      "allowed_action_patterns": [
+        "hashicorp/setup-terraform@*"
+      ]
+    },
+    "flock": { "enabled": false },
+    "evidence-hound": { "enabled": false },
+    "crm": { "enabled": false },
+    "home-lab-rack": { "enabled": false },
+    "cat5e-keystone": { "enabled": false },
+    "pine-tree": { "enabled": false },
+    "Coding-standards": { "enabled": false },
+    "operations-research-bok": { "enabled": false },
+    "story-first": { "enabled": false },
+    "fast-ai-practical-deep-learning": { "enabled": false },
+    "ubuntu-ml-setup-2025": { "enabled": false },
+    "oci-cloud-init": { "enabled": false },
+    "ci-test": { "enabled": false },
+    "fastapi-example": { "enabled": false },
+    "devsecops-platform": { "enabled": false },
+    "ScreenMelder": { "enabled": false },
+    "gspro-interface": { "enabled": false },
+    "cc-mfe-angular": { "enabled": false },
+    "cc-py-src-layout": { "enabled": false },
+    "cc-microservice-springboot": { "enabled": false },
+    "cc-microservice-dotnet": { "enabled": false },
+    "ContentReportBuilder": { "enabled": false },
+    "eLinect": { "enabled": false }
+  }
+}
